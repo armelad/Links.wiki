@@ -10,3 +10,7 @@ file: https://www.cisco.com/c/dam/en_us/solutions/industries/docs/finance/tradin
 ### OpenSCAP
 The OpenSCAP ecosystem provides multiple tools to assist administrators and auditors 
 https://www.open-scap.org/
+
+
+###Advanced Message Queuing Protocol 1.0 
+https://www.amqp.org/
