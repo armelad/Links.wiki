@@ -1,4 +1,4 @@
-[Test](https://www.cisco.com/c/dam/en_us/solutions/industries/docs/finance/trading_architecture.pdf)Welcome to the Links wiki!
+Links wiki
 
 Some links:
 
