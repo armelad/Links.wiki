@@ -5,7 +5,7 @@ Some links:
 ### Trading floor architecture:
 https://www.cisco.com/c/en/us/td/docs/solutions/Verticals/Trading_Floor_Architecture-E.html
 file: https://www.cisco.com/c/dam/en_us/solutions/industries/docs/finance/trading_architecture.pdf
-
+Vamsi TEch talks http://www.vamsitalkstech.com/
 
 ### OpenSCAP
 The OpenSCAP ecosystem provides multiple tools to assist administrators and auditors 
