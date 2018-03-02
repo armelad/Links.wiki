@@ -15,4 +15,6 @@ https://www.open-scap.org/
 ###Advanced Message Queuing Protocol 1.0 
 https://www.amqp.org/
 
+https://www.sans.org/reading-room/whitepapers/auditing/successful-siem-log-management-strategies-audit-compliance-33528
+
 
