@@ -4,6 +4,8 @@ http://course.fast.ai/index.html
 
 https://developers.google.com/machine-learning/crash-course/
 
+https://news.ycombinator.com/item?id=16493489
+
 Links wiki
 
 Some links:
