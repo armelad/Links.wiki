@@ -1,5 +1,7 @@
 https://apps.ankiweb.net/index.html
 
+http://course.fast.ai/index.html
+
 Links wiki
 
 Some links:
