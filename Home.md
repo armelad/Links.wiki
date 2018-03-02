@@ -2,6 +2,8 @@ https://apps.ankiweb.net/index.html
 
 http://course.fast.ai/index.html
 
+https://developers.google.com/machine-learning/crash-course/
+
 Links wiki
 
 Some links:
