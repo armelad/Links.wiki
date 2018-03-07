@@ -25,4 +25,4 @@ https://www.amqp.org/
 
 https://www.sans.org/reading-room/whitepapers/auditing/successful-siem-log-management-strategies-audit-compliance-33528
 
-
+https://www.computerhope.com/cmd.htm
